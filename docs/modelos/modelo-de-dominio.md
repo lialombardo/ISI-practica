@@ -32,7 +32,8 @@ Pendiente. Imagen prevista: `clases-dominio-gestion-recetas.png`. Fuente princip
 
 ### 3.3 Foro
 
-Pendiente. Imagen prevista: `clases-dominio-foro.png`. Fuente principal: acta §4 y acuerdos del apartado 9.
+Pendiente. Imagen prevista: `clases-dominio-foro.png`. Fuente principal: acta §4 y acuerdos del apartado 9. <img width="852" height="603" alt="Screenshot 2026-12-03 alle 21 57 59" src="https://github.com/user-attachments/assets/d38aed36-6af4-4294-968c-c356816abed8" />
+
 
 ### 3.4 Gestión de datos de salud
 
@@ -41,18 +42,26 @@ Pendiente. Imagen prevista: `clases-dominio-gestion-datos-salud.png`. Fuente pri
 ### 3.5 Gestión de publicaciones de salud
 
 Pendiente. Imagen prevista: `clases-dominio-gestion-publicaciones-salud.png`. Fuente principal: acta §6 y acuerdos del apartado 9.
+<img width="838" height="603" alt="Screenshot 2026-12-03 alle 21 59 44" src="https://github.com/user-attachments/assets/645181ab-8841-4d4f-944f-8526de9be4b7" />
+
 
 ### 3.6 Moderación de contenidos
 
 Pendiente. Imagen prevista: `clases-dominio-moderacion-contenidos.png`. Fuente principal: acta §7 y acuerdos del apartado 9.
+<img width="833" height="485" alt="Screenshot 2026-12-03 alle 22 00 30" src="https://github.com/user-attachments/assets/de3bc127-7768-4eee-b6ac-e0d3a52e82a1" />
+
 
 ### 3.7 Guía interactiva
 
 Pendiente. Imagen prevista: `clases-dominio-guia-interactiva.png`. Fuente principal: acta §8 y acuerdos del apartado 9.
+<img width="833" height="556" alt="Screenshot 2026-12-03 alle 22 00 58" src="https://github.com/user-attachments/assets/897d58a7-e795-466d-b2cb-710c527050a3" />
+
 
 ### 3.8 Organización en paquetes
 
 Pendiente. Imagen prevista: `paquetes-dominio.png`. Paquete raíz: `Dominio`. Paquetes funcionales: `01 Usuarios`, `02 Recetas`, `03 Foro`, `04 Datos de Salud`, `05 Publicaciones de Salud`, `06 Moderación de Contenidos`, `07 Guía Interactiva`.
+<img width="1879" height="1316" alt="Untitled" src="https://github.com/user-attachments/assets/8c05945c-14fb-4912-bbc2-6482c58c91b1" />
+
 
 Incluye las clases que ayuden a explicar la organización. Por cada dependencia, indica qué clase referenciada la justifica y cuál es su paquete de origen. Conserva el carácter parcial del trabajo si todavía faltan áreas.
 
